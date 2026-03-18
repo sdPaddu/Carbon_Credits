@@ -1,0 +1,87 @@
+Slide 1 – Title
+
+Title: Carbon MRV Web Platform
+
+Subtitle: Automated Tree Counting & Carbon Reporting
+
+Image: Tree / Carbon icon
+
+Slide 2 – Problem
+
+Carbon audits are slow, expensive, error-prone
+
+Manual audits cost $$$ per hectare
+
+Verification required by regulators and investors
+
+Slide 3 – Solution
+
+Upload images → detect trees → estimate carbon → generate reports
+
+Cloud-based, automated, repeatable
+
+Supports carbon credit verification
+
+Slide 4 – Product Architecture
+
+Insert System Architecture Diagram
+
+Highlight: Vision Engine, Carbon Module, Report Generator
+
+Slide 5 – Features
+
+Tree detection & counting
+
+Carbon estimation (CO₂)
+
+Time-based growth tracking
+
+Audit-ready PDF reports
+
+Role-based access & security
+
+Slide 6 – Market Opportunity
+
+Carbon credit market growth
+
+Corporates & NGOs need verified MRV
+
+Repeatable subscription model
+
+Slide 7 – Business Model
+
+Per Audit: ₹10k–₹50k
+
+Subscription: ₹2–5 L/year
+
+Pay per hectare: Custom pricing
+
+Slide 8 – Technology
+
+Frontend: React
+
+Backend: FastAPI (Python)
+
+Vision: YOLO + OpenCV
+
+Database: PostgreSQL + PostGIS
+
+Cloud: AWS / GCP
+
+Slide 9 – Roadmap
+
+Phase 1: MVP (Tree Detection + Reports)
+
+Phase 2: Dashboard & Analytics
+
+Phase 3: Cloud SaaS & Customer Pilot
+
+Phase 4: Satellite integration & Blockchain verification
+
+Slide 10 – Team / Contact
+
+[Your Name] – Developer / Vision Engineer
+
+Email / LinkedIn
+
+Optional: “Looking for Pilot Customers / Partners”

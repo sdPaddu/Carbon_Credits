@@ -1,0 +1,49 @@
+
+
+https://chatgpt.com/share/694be95f-f004-8007-b519-93cf135a9ec6
+
+node install-------------------------------------------------
+Go to https://nodejs.org
+
+Download LTS (Node 22.x)
+(button usually says “LTS – Recommended for most users”)
+
+Install → restart terminal
+
+Verify:
+
+node -v
+npm -v
+
+
+If it shows something like:
+
+v22.x.x
+
+--------------------------------
+✅ Quick Checklist for Installer
+
+Run postgis-bundle-pg16x64-setup-3.5.3-2.exe
+
+PostgreSQL directory → D:\PostgreSQL
+
+Select components:
+
+[✔] PostGIS
+
+[✔] Raster Support
+
+[✔] Topology Support
+
+Advanced options:
+
+[✔] Register PROJ library
+
+[✔] Register GDAL
+
+Everything else → leave unchecked
+
+Install → Finish
+
+Windows Installer (.msi).
+--------------------------------------------------

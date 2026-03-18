@@ -1,0 +1,97 @@
+1. Check Python Version (>= 3.10)
+python --version
+
+2. Create Virtual Environment
+python -m venv yolov_env
+
+Activate Environment
+yolov_env\Scripts\activate
+
+3. Upgrade pip
+pip install --upgrade pip
+
+4. Install Required Libraries
+pip install torch torchvision opencv-python
+
+5. Install YOLO (Ultralytics)
+pip install ultralytics
+
+6. Verify Installation
+Check YOLO
+yolo --version
+
+Check PyTorch
+python -c "import torch; print(torch.__version__)"
+
+Check OpenCV
+python -c "import cv2; print(cv2.__version__)"
+
+7. Download High-Accuracy YOLO Model
+yolo model download yolov8l.pt
+
+
+(Optional higher accuracy)
+
+yolo model download yolov8x.pt
+
+8. Run Detection on Image
+yolo detect predict model=yolov8l.pt source="image.jpg"
+
+Output Folder
+runs/detect/predict/
+
+9. Run Detection on Folder
+yolo detect predict model=yolov8l.pt source="images/"
+
+10. Run Detection Using Webcam
+yolo detect predict model=yolov8l.pt source=0
+
+11. Python Test Script (Optional)
+from ultralytics import YOLO
+import cv2
+
+model = YOLO("yolov8l.pt")
+img = cv2.imread("image.jpg")
+results = model(img)
+annotated = results[0].plot()
+
+cv2.imshow("YOLO Detection", annotated)
+cv2.waitKey(0)
+cv2.destroyAllWindows()
+
+
+Run:
+
+python test_yolo.py
+
+12. Dataset Structure (For Training)
+dataset/
+ ├── images/
+ │   ├── train/
+ │   └── val/
+ └── labels/
+     ├── train/
+     └── val/
+
+
+Class:
+
+0 = tree
+
+13. Train YOLO for Tree Detection
+yolo detect train model=yolov8l.pt data=data.yaml epochs=100 imgsz=1024
+
+14. Notes
+
+Use YOLOv8 Large (yolov8l.pt) for satellite images
+
+Pretrained models cannot detect trees correctly
+
+Custom training is mandatory for tree detection
+
+Increase imgsz for better satellite accuracy
+
+15. Recommended for Satellite Images
+Model   : yolov8l / yolov8x
+ImageSz: 1024
+Epochs : 100+
